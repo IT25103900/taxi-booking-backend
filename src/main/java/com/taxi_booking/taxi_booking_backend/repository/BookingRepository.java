@@ -8,6 +8,6 @@ import java.util.List;
 public interface BookingRepository extends JpaRepository<TaxiBooking, Long> {
     List<TaxiBooking> findByPassengerId(Long passengerId);
 
-    // NEW: Fetch all jobs matching a specific status (e.g., REQUESTED)
+    // etch all jobs matching a specific status (e.g., REQUESTED)
     List<TaxiBooking> findByStatus(BookingStatus status);
 }
